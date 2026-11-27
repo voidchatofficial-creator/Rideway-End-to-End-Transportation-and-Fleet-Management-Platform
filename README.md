@@ -4,7 +4,7 @@
 **Built by:** Ravi K. | Founder @ **VOID DIGITAL** (Govt. Registered MSME)  
 **Hire / Connect:** [Upwork Profile](https://upwork.com)
 
-![Rideway Fleet & Vehicle Booking Preview](./rideway-preview.png)
+
 
 ---
 
