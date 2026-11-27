@@ -1,14 +1,8 @@
 # Rideway — End-to-End Transportation & Fleet Management Platform
 
-[![Live Demo](https://shields.io)](https://transport-web-psi.vercel.app/)
-[![Hire on Upwork](https://shields.io)](https://upwork.com)
+**[Live Demo on Vercel](https://transport-web-psi.vercel.app/)** | **[Hire on Upwork](https://upwork.com)**
 
-![Next.js](https://shields.io)
-![React](https://shields.io)
-![TypeScript](https://shields.io)
-![Tailwind CSS](https://shields.io)
-![Firebase](https://shields.io)
-![Vercel](https://shields.io)
+`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Firebase Auth & Firestore` · `Vercel`
 
 **Built by:** Ravi K. | Founder @ **VOID DIGITAL** (Govt. Registered MSME)
 
